@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# WhatsApp Session
+auth_info/
+
+# Database
+data/*.db
+
+# Downloads
+downloads/
+
+# Logs
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# PM2
+pids/
+*.pid
